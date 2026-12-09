@@ -25,7 +25,7 @@ with st.sidebar:
     st.caption("AI OpenBuild Hackathon Edition")
     
     api_key = st.text_input("Google Gemini API Key", type="password", help="Paste your Gemini API key here")
-    model_choice = st.selectbox("AI Model", ["gemini-flash-latest", "gemini-2.5-flash"])
+    model_choice = st.selectbox("AI Model", ["gemini-3.5-flash-lite", "gemini-3.5-flash"])
     
     st.divider()
     st.subheader("🧪 Built-in Test Suite")
